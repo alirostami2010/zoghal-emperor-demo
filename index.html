@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ذغال امپراطور؛ فروش تکی و عمده ذغال با کیفیت، ارسال سریع و قیمت ویژه خرید عمده." />
+  <title>ذغال امپراطور | فروش تکی و عمده</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+
+  <div class="embers" id="embers" aria-hidden="true"></div>
+
+  <!-- ================= هدر ================= -->
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+            <path fill="currentColor" d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s2 1 2-2c0-1 0-2 1-4z"/>
+          </svg>
+        </span>
+        <span class="brand-text">ذغال <strong>امپراطور</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#products">محصولات</a>
+        <a href="#wholesale">خرید عمده</a>
+        <a href="#why">چرا ما</a>
+        <a href="#process">روند سفارش</a>
+        <a href="#faq">سوالات متداول</a>
+        <a href="#contact">تماس</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartToggle" aria-label="سبد خرید">
+          <span>🛒</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="منو">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= هیرو ================= -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge">کارگاه و انبار مستقیم</span>
+          <h1>گرمای <span class="gold">اصیل</span> برای هر سفارش</h1>
+          <p class="lead">
+            ذغال امپراطور با سوخت طولانی، دود کم و کیفیت یکدست. برای مصرف خانگی،
+            کبابی و رستوران، هم به صورت تکی و هم عمده، با ارسال سریع.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">خرید تکی</a>
+            <a href="#wholesale" class="btn btn-ghost">خرید عمده و قیمت ویژه</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orb">
+            <div class="orb-core">
+              <svg viewBox="0 0 24 24" width="120" height="120" aria-hidden="true">
+                <path fill="currentColor" d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s2 1 2-2c0-1 0-2 1-4z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats">
+          <div class="stat reveal"><strong data-count="15">0</strong><span>سال تجربه</span></div>
+          <div class="stat reveal"><strong data-count="1200">0</strong><span>مشتری راضی</span></div>
+          <div class="stat reveal"><strong data-count="80">0</strong><span>تن تولید ماهانه</span></div>
+          <div class="stat reveal"><strong data-count="25">0</strong><span>استان تحت پوشش</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= محصولات ================= -->
+    <section class="section" id="products">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="badge">محصولات</span>
+          <h2>انتخاب کنید؛ تکی یا عمده</h2>
+          <p>برای خرید تکی، بسته‌های ۵ کیلویی را سفارش دهید. برای خرید عمده، هرچه بیشتر بخرید، قیمت هر کیلو کمتر می‌شود.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist">
+          <button class="tab active" data-mode="retail" role="tab">خرید تکی</button>
+          <button class="tab" data-mode="wholesale" role="tab">خرید عمده</button>
+        </div>
+
+        <div class="grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= خرید عمده ================= -->
+    <section class="section section-alt" id="wholesale">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="badge">خرید عمده</span>
+          <h2>هرچه بیشتر، ارزان‌تر</h2>
+          <p>تخفیف بر اساس مقدار خرید هر محصول محاسبه می‌شود و همزمان در سبد خرید دیده می‌شود.</p>
+        </header>
+
+        <div class="tiers" id="tiers"></div>
+
+        <div class="wholesale-note reveal">
+          <div>
+            <h3>حداقل سفارش عمده: ۱۰۰ کیلو</h3>
+            <p>سفارش‌های بالای ۱ تن شامل مشاوره تخصصی برای تامین مستمر، بارگیری اختصاصی و امکان تسویه اعتباری (طبق توافق) می‌شوند.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary">استعلام قیمت سفارش بزرگ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= چرا ما ================= -->
+    <section class="section" id="why">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="badge">چرا امپراطور؟</span>
+          <h2>کیفیتی که با آن گرم می‌شوید</h2>
+        </header>
+
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature-icon">🔥</div>
+            <h3>سوخت طولانی</h3>
+            <p>حرارت پایدار و زمان سوختن بیشتر نسبت به ذغال‌های معمولی.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">💨</div>
+            <h3>دود کم</h3>
+            <p>تولید دود کمتر، بوی مطبوع‌تر و طعم بهتر برای کباب.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">⚖️</div>
+            <h3>وزن واقعی</h3>
+            <p>توزین دقیق با ترازوی تایید شده و بسته‌بندی محکم بدون ضایعات.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">🚚</div>
+            <h3>ارسال سریع</h3>
+            <p>بارگیری و ارسال از کارگاه خودمان، با هماهنگی زمان تحویل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= روند سفارش ================= -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="badge">روند سفارش</span>
+          <h2>چهار مرحله تا دریافت کالا</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal"><span class="step-num">۱</span><h3>انتخاب محصول</h3><p>نوع ذغال و مقدار مورد نیاز را در سبد خرید قرار دهید.</p></li>
+          <li class="step reveal"><span class="step-num">۲</span><h3>ثبت اطلاعات</h3><p>نام، شماره تماس و آدرس تحویل را وارد کنید.</p></li>
+          <li class="step reveal"><span class="step-num">۳</span><h3>تایید و آماده‌سازی</h3><p>کارشناس ما ظرف کمتر از ۲ ساعت کاری تماس می‌گیرد و سفارش را تایید می‌کند.</p></li>
+          <li class="step reveal"><span class="step-num">۴</span><h3>تحویل</h3><p>کالا با بسته‌بندی مناسب ارسال و تحویل داده می‌شود.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= نظرات ================= -->
+    <section class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="badge">نظر مشتریان</span>
+          <h2>تجربه کسانی که امپراطور را انتخاب کردند</h2>
+        </header>
+
+        <div class="reviews">
+          <article class="review reveal">
+            <p>"برای رستوران هر هفته سفارش می‌دهم. کیفیت ثابت است و ارسال همیشه به موقع."</p>
+            <div class="review-meta"><span class="avatar">م</span><div><strong>مجتبی ر.</strong><small>صاحب رستوران</small></div></div>
+          </article>
+          <article class="review reveal">
+            <p>"ذغال خانگی‌ام دود کمی داره و سوختنش خیلی طولانیه. قیمت هم منصفانه است."</p>
+            <div class="review-meta"><span class="avatar">ن</span><div><strong>نرگس ا.</strong><small>مشتری خانگی</small></div></div>
+          </article>
+          <article class="review reveal">
+            <p>"سفارش عمده ۱ تنی دادم، تخفیف درست محاسبه شد و بارگیری دقیق انجام شد."</p>
+            <div class="review-meta"><span class="avatar">ح</span><div><strong>حامد ک.</strong><small>پیمانکار کبابی</small></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= سوالات متداول ================= -->
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <span class="badge">سوالات متداول</span>
+          <h2>پاسخ سوال‌های رایج</h2>
+        </header>
+
+        <div class="faq">
+          <details class="reveal">
+            <summary>حداقل سفارش عمده چقدر است؟</summary>
+            <p>حداقل سفارش عمده ۱۰۰ کیلوگرم برای هر محصول است و مقدار آن در مراحل ۵۰ کیلویی افزایش می‌یابد.</p>
+          </details>
+          <details class="reveal">
+            <summary>روش‌های پرداخت چیست؟</summary>
+            <p>پرداخت کارت‌به‌کارت، واریز به حساب و پرداخت در محل (برای شهر کارگاه) امکان‌پذیر است.</p>
+          </details>
+          <details class="reveal">
+            <summary>هزینه ارسال چقدر است؟</summary>
+            <p>برای سفارش‌های تکی تا مبلغ ۵ میلیون تومان، هزینه ارسال جداگانه محاسبه می‌شود. بالاتر از آن ارسال رایگان است. هزینه ارسال عمده پس از هماهنگی اعلام می‌شود.</p>
+          </details>
+          <details class="reveal">
+            <summary>آیا امکان بازگرداندن کالا وجود دارد؟</summary>
+            <p>در صورت آسیب دیدن بسته‌بندی یا مغایرت با سفارش، تا ۴۸ ساعت پس از تحویل، کالا تعویض یا مبلغ بازگردانده می‌شود.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= تماس ================= -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="badge">تماس با ما</span>
+          <h2 class="contact-title">برای استعلام یا سفارش بزرگ با ما در تماس باشید</h2>
+          <ul class="contact-info">
+            <li><span>📍</span> آدرس: شهرک صنعتی، خیابان اصلی، کارگاه ذغال امپراطور</li>
+            <li><span>📞</span> تلفن: <a href="tel:02112345678">۰۲۱-۱۲۳۴۵۶۷۸</a></li>
+            <li><span>📱</span> موبایل: <a href="tel:09121234567">۰۹۱۲-۱۲۳-۴۵۶۷</a></li>
+            <li><span>🕘</span> ساعت کاری: شنبه تا پنج‌شنبه، ۸ تا ۱۷</li>
+          </ul>
+          <a class="map-link" href="https://maps.google.com/?q=ذغال+امپراطور" target="_blank" rel="noopener">مشاهده در نقشه ←</a>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>پیام بگذارید</h3>
+          <div class="field">
+            <label for="cName">نام و نام خانوادگی</label>
+            <input id="cName" type="text" placeholder="مثلا علی محمدی" required />
+          </div>
+          <div class="field">
+            <label for="cPhone">شماره تماس</label>
+            <input id="cPhone" type="tel" placeholder="۰۹۱۲۱۲۳۴۵۶۷" inputmode="numeric" required />
+          </div>
+          <div class="field">
+            <label for="cMsg">پیام شما</label>
+            <textarea id="cMsg" rows="4" placeholder="نوع ذغال، مقدار و شهر مقصد را بنویسید"></textarea>
+          </div>
+          <button class="btn btn-primary block" type="submit">ارسال پیام</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= فوتر ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s2 1 2-2c0-1 0-2 1-4z"/>
+          </svg>
+        </span>
+        <span class="brand-text">ذغال <strong>امپراطور</strong></span>
+      </div>
+      <p>فروش تکی و عمده ذغال با کیفیت از کارگاه و انبار مستقیم</p>
+      <p class="copy">© ۱۴۰۴ تمامی حقوق محفوظ است</p>
+    </div>
+  </footer>
+
+  <!-- ================= سبد خرید ================= -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="drawer" aria-label="سبد خرید">
+    <div class="drawer-head">
+      <h3>سبد خرید</h3>
+      <button class="icon-btn" data-close-drawer aria-label="بستن">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="sum-row"><span>جمع اقلام</span><span id="cartSubtotal">۰ تومان</span></div>
+      <div class="sum-row"><span>ارسال</span><span id="cartShipping">—</span></div>
+      <div class="sum-row total"><span>مبلغ قابل پرداخت</span><strong id="cartTotal">۰ تومان</strong></div>
+      <p class="ship-note" id="shipNote"></p>
+      <button class="btn btn-primary block" id="checkoutBtn">ادامه و ثبت سفارش</button>
+    </div>
+  </aside>
+
+  <!-- ================= مودال ثبت سفارش ================= -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-box">
+      <button class="icon-btn modal-close" data-close-modal aria-label="بستن">✕</button>
+      <h3 id="checkoutTitle">اطلاعات ارسال</h3>
+      <form id="checkoutForm" novalidate>
+        <div class="field">
+          <label for="oName">نام و نام خانوادگی</label>
+          <input id="oName" type="text" required />
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="oPhone">شماره موبایل</label>
+          <input id="oPhone" type="tel" inputmode="numeric" placeholder="۰۹۱۲۱۲۳۴۵۶۷" required />
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="oCity">شهر</label>
+          <input id="oCity" type="text" required />
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="oAddress">آدرس کامل</label>
+          <textarea id="oAddress" rows="3" required></textarea>
+          <small class="err"></small>
+        </div>
+        <fieldset class="payment">
+          <legend>روش پرداخت</legend>
+          <label class="radio"><input type="radio" name="pay" value="card" checked /> <span>کارت‌به‌کارت</span></label>
+          <label class="radio"><input type="radio" name="pay" value="cod" /> <span>پرداخت در محل (شهر کارگاه)</span></label>
+        </fieldset>
+        <button class="btn btn-primary block" type="submit">ثبت نهایی سفارش</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= مودال موفقیت ================= -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true">
+    <div class="modal-box center">
+      <div class="success-icon">✓</div>
+      <h3>سفارش شما ثبت شد</h3>
+      <p>کد پیگیری: <strong id="orderCode" class="gold"></strong></p>
+      <p class="muted">کارشناسان ما ظرف کمتر از ۲ ساعت کاری با شما تماس می‌گیرند.</p>
+      <button class="btn btn-primary" data-close-modal>متوجه شدم</button>
+    </div>
+  </div>
+
+  <!-- ================= اعلان‌ها ================= -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- ================= دکمه بالا ================= -->
+  <button class="back-top" id="backTop" aria-label="بازگشت به بالا">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
